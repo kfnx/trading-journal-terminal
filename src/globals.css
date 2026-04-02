@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Terminal Design System */
+:root {
+  /* Primary — terminal green */
+  --color-primary-50:  #001a0d;
+  --color-primary-100: #003320;
+  --color-primary-200: #004d2f;
+  --color-primary-300: #007a4c;
+  --color-primary-400: #00a866;
+  --color-primary-500: #00d992;
+  --color-primary-600: #00d992;
+  --color-primary-700: #00b87c;
+  --color-primary-800: #008f5f;
+  --color-primary-900: #005c3c;
+  --color-primary-950: #000f06;
+
+  /* Neutral — cool dark slate */
+  --color-neutral-50:  #f0f0f8;
+  --color-neutral-100: #d8d8ec;
+  --color-neutral-200: #b0b0cc;
+  --color-neutral-300: #8888aa;
+  --color-neutral-400: #606088;
+  --color-neutral-500: #484870;
+  --color-neutral-600: #30304e;
+  --color-neutral-700: #1e1e36;
+  --color-neutral-800: #141428;
+  --color-neutral-900: #0c0c1e;
+  --color-neutral-950: #05050f;
+
+  /* Success — terminal green */
+  --color-success-50:  #001a0d;
+  --color-success-100: #003320;
+  --color-success-200: #004d2f;
+  --color-success-300: #007a4c;
+  --color-success-400: #00a866;
+  --color-success-500: #00d992;
+  --color-success-600: #00d992;
+  --color-success-700: #00b87c;
+  --color-success-800: #008f5f;
+  --color-success-900: #005c3c;
+  --color-success-950: #000f06;
+
+  /* Error — hot red */
+  --color-error-50:  #1a0009;
+  --color-error-100: #330011;
+  --color-error-200: #66001e;
+  --color-error-300: #99002e;
+  --color-error-400: #cc003d;
+  --color-error-500: #ff4655;
+  --color-error-600: #ff4655;
+  --color-error-700: #cc3844;
+  --color-error-800: #992a33;
+  --color-error-900: #661c22;
+  --color-error-950: #1a0009;
+
+  /* Warning */
+  --color-warning-50:  #1a1000;
+  --color-warning-500: #f59e0b;
+  --color-warning-600: #d97706;
+
+  /* Light semantic (fallback) */
+  --bg-primary:   #ffffff;
+  --bg-secondary: #f8fafc;
+  --bg-tertiary:  #f1f5f9;
+  --border-color: #e2e8f0;
+  --text-primary:   #0f172a;
+  --text-secondary: #475569;
+  --text-tertiary:  #94a3b8;
+}
+
+/* Terminal dark */
+.dark {
+  --bg-primary:   #08080e;
+  --bg-secondary: #06060d;
+  --bg-tertiary:  #0c0c1a;
+  --border-color: #18182c;
+  --text-primary:   #e0e0f0;
+  --text-secondary: #5858a0;
+  --text-tertiary:  #2a2a50;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-neutral-700);
+  border-radius: 2px;
+}
